@@ -1,0 +1,7 @@
+target/
+logs/*.log
+logs/*.pid
+*.tar.gz
+.idea/
+*.class
+.mvn/
